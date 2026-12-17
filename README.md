@@ -1,5 +1,7 @@
 # rosé — 22,186 ways to say “i love you”
 
+**Live:** https://indresh3103-source.github.io/rose-22186/ · **Source:** https://github.com/indresh3103-source/rose-22186
+
 A generative love poem built as a single page experience. A rose is woven live from
 **exactly 22,186 text particles** — 117 translations of “I love you” set as instanced
 typography on procedural petal, stem, leaf and sepal surfaces. No stock photography,
